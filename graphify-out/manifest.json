@@ -1,0 +1,164 @@
+{
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/client/.oxlintrc.json": {
+    "mtime": 1795167273.5293496,
+    "seen": 1796030202.818445,
+    "ast_hash": "029f4905006c1fffd96bc863e2d98d3e",
+    "semantic_hash": "029f4905006c1fffd96bc863e2d98d3e"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/client/package.json": {
+    "mtime": 1795167330.5351012,
+    "seen": 1796030202.818453,
+    "ast_hash": "649873ac57c43c95a58f7bf28e1398b3",
+    "semantic_hash": "649873ac57c43c95a58f7bf28e1398b3"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/client/src/App.tsx": {
+    "mtime": 1795167273.5343628,
+    "seen": 1796030202.8184562,
+    "ast_hash": "e4931f6d58500c8315d8198f9aa64ff0",
+    "semantic_hash": "e4931f6d58500c8315d8198f9aa64ff0"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/client/src/index.css": {
+    "mtime": 1795167357.153485,
+    "seen": 1796030202.8184571,
+    "ast_hash": "8838ac251462a5da2cd1dc0a136ee953",
+    "semantic_hash": "8838ac251462a5da2cd1dc0a136ee953"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/client/src/main.tsx": {
+    "mtime": 1795167273.5384424,
+    "seen": 1796030202.8184588,
+    "ast_hash": "787e5a07efeb2bf6209d5937195f2f68",
+    "semantic_hash": "787e5a07efeb2bf6209d5937195f2f68"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/client/tsconfig.app.json": {
+    "mtime": 1795167273.539392,
+    "seen": 1796030202.81846,
+    "ast_hash": "5f2dafd737dea8a4ddcbb10f5113ac5a",
+    "semantic_hash": "5f2dafd737dea8a4ddcbb10f5113ac5a"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/client/tsconfig.json": {
+    "mtime": 1795167273.5400834,
+    "seen": 1796030202.818461,
+    "ast_hash": "a3d39fa780ebff65444de257f291ce6c",
+    "semantic_hash": "a3d39fa780ebff65444de257f291ce6c"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/client/tsconfig.node.json": {
+    "mtime": 1795167273.5408137,
+    "seen": 1796030202.818462,
+    "ast_hash": "f9cb81ddcea69ffdab672fc8c48dca66",
+    "semantic_hash": "f9cb81ddcea69ffdab672fc8c48dca66"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/client/vite.config.ts": {
+    "mtime": 1795167343.244599,
+    "seen": 1796030202.818463,
+    "ast_hash": "8be68439402492554df13a2c506303a5",
+    "semantic_hash": "8be68439402492554df13a2c506303a5"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/config/__init__.py": {
+    "mtime": 1795167512.0336835,
+    "seen": 1796030202.818464,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/config/asgi.py": {
+    "mtime": 1795167512.0343564,
+    "seen": 1796030202.818465,
+    "ast_hash": "ef505e3ad5bfc01203a164bcefc38ba5",
+    "semantic_hash": "ef505e3ad5bfc01203a164bcefc38ba5"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/config/settings.py": {
+    "mtime": 1795168436.2931585,
+    "seen": 1796030202.8184671,
+    "ast_hash": "da0e85facf27c7f6af5b280c754d6d7b",
+    "semantic_hash": "da0e85facf27c7f6af5b280c754d6d7b"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/config/urls.py": {
+    "mtime": 1795167512.0341077,
+    "seen": 1796030202.818468,
+    "ast_hash": "0f748e1687ed14e57d8359e3c89d120a",
+    "semantic_hash": "0f748e1687ed14e57d8359e3c89d120a"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/config/wsgi.py": {
+    "mtime": 1795167512.0350077,
+    "seen": 1796030202.818469,
+    "ast_hash": "24804d2590694f7d3f976bdbdadf7a0a",
+    "semantic_hash": "24804d2590694f7d3f976bdbdadf7a0a"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/core/__init__.py": {
+    "mtime": 1795177469.5904684,
+    "seen": 1796030202.81847,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/core/admin.py": {
+    "mtime": 1795177469.5912623,
+    "seen": 1796030202.818471,
+    "ast_hash": "e3dc717de887db03a015667a5fec59d8",
+    "semantic_hash": "e3dc717de887db03a015667a5fec59d8"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/core/apps.py": {
+    "mtime": 1795177469.5920575,
+    "seen": 1796030202.818472,
+    "ast_hash": "3416954d5516f91f182e1b0424f0e42e",
+    "semantic_hash": "3416954d5516f91f182e1b0424f0e42e"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/core/migrations/__init__.py": {
+    "mtime": 1795177469.5933573,
+    "seen": 1796030202.8184729,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/core/models.py": {
+    "mtime": 1795177469.592361,
+    "seen": 1796030202.818474,
+    "ast_hash": "8c4eb991c6dca757bdd77f539092e29b",
+    "semantic_hash": "8c4eb991c6dca757bdd77f539092e29b"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/core/tests.py": {
+    "mtime": 1795177469.593006,
+    "seen": 1796030202.818475,
+    "ast_hash": "465b7e9f69bfd158c850cdfbc7306818",
+    "semantic_hash": "465b7e9f69bfd158c850cdfbc7306818"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/core/views.py": {
+    "mtime": 1795177469.5909178,
+    "seen": 1796030202.818476,
+    "ast_hash": "f467fa232324ad139aaecd0df7698f3f",
+    "semantic_hash": "f467fa232324ad139aaecd0df7698f3f"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/manage.py": {
+    "mtime": 1795167512.0333164,
+    "seen": 1796030202.8184772,
+    "ast_hash": "09ce28f22db4398409f377833475117f",
+    "semantic_hash": "09ce28f22db4398409f377833475117f"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/AGENTS.md": {
+    "mtime": 1796029098.3579612,
+    "seen": 1796030202.818478,
+    "ast_hash": "9c9200425215c39e62e5f02c4a881233",
+    "semantic_hash": "9c9200425215c39e62e5f02c4a881233"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/README.md": {
+    "mtime": 1795163902.395472,
+    "seen": 1796030202.818479,
+    "ast_hash": "2ae75e030ffd493f5e836142b04a5a31",
+    "semantic_hash": "2ae75e030ffd493f5e836142b04a5a31"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/client/index.html": {
+    "mtime": 1795167273.5306315,
+    "seen": 1796030202.81848,
+    "ast_hash": "baf21e21fca5b61275289951469977fd",
+    "semantic_hash": "baf21e21fca5b61275289951469977fd"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/server/requirements.txt": {
+    "mtime": 1796027554.6208684,
+    "seen": 1796030202.818481,
+    "ast_hash": "f8722ace1f2c34496d624a97dc1cdab5",
+    "semantic_hash": "f8722ace1f2c34496d624a97dc1cdab5"
+  },
+  "/Users/sarwagyaacharya/NCEITCLUB/projects/SportsOpsPlatform/main.pdf": {
+    "mtime": 1794727974.3835745,
+    "seen": 1796030202.818482,
+    "ast_hash": "8396785663d57958477d83d3fbc278bd",
+    "semantic_hash": "8396785663d57958477d83d3fbc278bd"
+  }
+}
